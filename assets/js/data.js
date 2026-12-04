@@ -562,26 +562,6 @@ window.STORE_DATA = {
         "gaming",
         "media"
       ]
-    },
-    {
-      "id": "L7ef26lko",
-      "number": 26,
-      "brand": "TESTBRAND",
-      "model": "Test Device ZZ",
-      "tier": 1,
-      "price": 12345,
-      "cpu": "Core i7 TEST",
-      "gpu": "",
-      "gpuFamily": "",
-      "ram": "",
-      "ramGB": 0,
-      "disk": "",
-      "storageGB": 0,
-      "screen": "",
-      "screenInch": 0,
-      "hz": null,
-      "photo": "",
-      "use": []
     }
   ]
 };
