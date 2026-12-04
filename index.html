@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<title>الشيخ ستور — لابتوبات كسر زيرو</title>
+<meta name="description" content="لابتوبات كسر زيرو بمواصفات مكتوبة وأسعار واضحة. معاينة على المحل في سموحة، الإسكندرية.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="assets/css/fonts-ar.css">
+<link rel="stylesheet" href="assets/css/fonts-latin.css">
+<link rel="stylesheet" href="assets/css/store.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap site-head-in">
+    <a class="brand" href="#top">
+      <img src="assets/img/logo.jpg" alt="لوجو الشيخ ستور">
+      <span>
+        <span class="brand-name">الشيخ ستور</span>
+        <span class="brand-sub">لابتوبات كسر زيرو · الإسكندرية</span>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="تنقل">
+      <a href="#catalog">الكاتالوج</a>
+      <a href="#about">عن المحل</a>
+    </nav>
+    <a class="head-cta" id="headWhats" href="#" target="_blank" rel="noopener noreferrer">واتساب</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <h1>لابتوب كسر زيرو، ومواصفاته مكتوبة</h1>
+      <p>كل جهاز بمواصفاته الحقيقية وسعره النهائي. تختار من هنا، وتيجي تعاين الجهاز بنفسك على المحل في سموحة.</p>
+      <div class="hero-badges">
+        <span class="hero-badge"><b id="statCount">25</b> جهاز متاح</span>
+        <span class="hero-badge">معاينة في المحل</span>
+        <span class="hero-badge">أسعار المحل النهائية</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="toolbar">
+      <div class="wrap toolbar-in">
+        <div class="search-box" id="searchBox">
+          <input id="q" type="search" placeholder="ابحث عن ماركة أو معالج أو كارت شاشة…" aria-label="بحث في الأجهزة" autocomplete="off">
+          <span class="search-ico" aria-hidden="true">⌕</span>
+          <button class="search-clear" id="qClear" type="button" aria-label="مسح البحث">✕</button>
+        </div>
+        <div class="sort-wrap">
+          <label for="sort">الترتيب</label>
+          <select id="sort">
+            <option value="cheap">الأرخص أولًا</option>
+            <option value="expensive">الأغلى أولًا</option>
+            <option value="ram">أكبر رام</option>
+            <option value="storage">أكبر تخزين</option>
+            <option value="new">الأحدث إضافة</option>
+          </select>
+        </div>
+        <button class="btn btn-ghost filters-toggle" id="filtersToggle" type="button" aria-expanded="false" aria-controls="side">
+          الفلاتر <span id="filtersBadge"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="wrap store-body">
+      <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+      <aside class="side" id="side" aria-label="الفلاتر">
+        <div class="side-head">
+          <span class="side-title">فلترة</span>
+          <button class="side-reset" id="sideReset" type="button" disabled>مسح الكل</button>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">الفئة</div>
+          <div class="fopts" data-group="tier">
+            <button class="fopt" type="button" data-value="all" aria-pressed="true">كل الفئات</button>
+            <button class="fopt" type="button" data-value="1" aria-pressed="false">الفئة الأولى</button>
+            <button class="fopt" type="button" data-value="2" aria-pressed="false">الفئة الثانية</button>
+            <button class="fopt" type="button" data-value="3" aria-pressed="false">الفئة الثالثة</button>
+          </div>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">الماركة</div>
+          <div class="fopts" data-group="brand" id="brandOpts"></div>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">الاستخدام</div>
+          <div class="fopts" data-group="use" id="useOpts"></div>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">مقاس الشاشة</div>
+          <div class="fopts" data-group="screen">
+            <button class="fopt" type="button" data-value="all" aria-pressed="true">الكل</button>
+            <button class="fopt" type="button" data-value="14" aria-pressed="false">14 بوصة وأصغر</button>
+            <button class="fopt" type="button" data-value="15" aria-pressed="false">15–16 بوصة</button>
+            <button class="fopt" type="button" data-value="17" aria-pressed="false">17 بوصة وأكبر</button>
+          </div>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">الرام</div>
+          <div class="fopts" data-group="ram" id="ramOpts"></div>
+        </div>
+
+        <div class="fgroup">
+          <div class="fgroup-title">أقصى سعر</div>
+          <input class="price-slider" id="priceRange" type="range" min="0" max="100" step="1" value="100" aria-label="أقصى سعر">
+          <div class="price-row">
+            <span>حتى <span class="price-value" id="priceValue">—</span></span>
+            <span id="priceMinLabel">—</span>
+          </div>
+        </div>
+
+        <div class="side-foot">
+          <button class="btn btn-primary" id="drawerApply" type="button" style="width:100%">عرض النتائج</button>
+        </div>
+      </aside>
+
+      <section aria-label="الأجهزة">
+        <div class="results-head">
+          <span class="result-count" id="count" role="status" aria-live="polite">—</span>
+          <button class="btn btn-quiet" id="resetAll" type="button" hidden>إعادة ضبط البحث والفلاتر</button>
+        </div>
+        <div class="chips" id="chips"></div>
+        <div class="grid" id="grid"></div>
+        <div id="empty" hidden>
+          <div class="empty">
+            <h3>مفيش جهاز بالمواصفات دي</h3>
+            <p>جرّب تشيل فلتر أو توسّع السعر شوية.</p>
+            <button class="btn btn-primary" id="emptyReset" type="button">مسح كل الفلاتر</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>عن الشيخ ستور</h2>
+        <p>بنبيع لابتوبات مستعملة بحالة كسر زيرو، كل جهاز متفحص وبمواصفاته المكتوبة. الأسعار اللي على الموقع هي أسعار المحل، والمعاينة على المحل قبل الشراء.</p>
+        <p>لو عايز جهاز معين مش موجود في الكاتالوج، كلّمنا على واتساب وقولنا المواصفات اللي محتاجها.</p>
+      </div>
+      <div>
+        <ul class="about-list">
+          <li>
+            <span class="ico" aria-hidden="true">📍</span>
+            <span><b>العنوان</b><span>سموحة، سوق الكمبيوتر، شارع الأديب محمد توفيق، بجوار فندق سعد الدين، الإسكندرية</span></span>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">☎</span>
+            <span><b>أرقام المحل</b><span class="phone-pill"><a href="https://wa.me/201202044187" target="_blank" rel="noopener noreferrer">01202044187</a> · <a href="tel:+201272840723">01272840723</a></span></span>
+          </li>
+          <li>
+            <span class="ico" aria-hidden="true">↗</span>
+            <span><b>تابعنا</b><span class="phone-pill">
+              <a href="https://www.facebook.com/profile.php?id=61565659444126" target="_blank" rel="noopener noreferrer">فيسبوك</a> ·
+              <a href="https://www.instagram.com/al_sheikh_s" target="_blank" rel="noopener noreferrer">إنستجرام</a> ·
+              <a href="https://www.tiktok.com/@al_sheikh_store1" target="_blank" rel="noopener noreferrer">تيك توك</a>
+            </span></span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>الشيخ ستور — لابتوبات كسر زيرو · الإسكندرية</span>
+    <span>الأسعار قابلة للتغيير حسب توفر الجهاز</span>
+  </div>
+</footer>
+
+<dialog class="product" id="pd">
+  <button class="pd-close" id="pdClose" type="button" aria-label="إغلاق">✕</button>
+  <div class="pd-grid">
+    <div class="pd-media"><img id="pdImg" alt=""></div>
+    <div class="pd-info">
+      <div class="pd-brand" id="pdBrand"></div>
+      <h2 class="pd-title" id="pdTitle"></h2>
+      <p class="pd-price" id="pdPrice"></p>
+      <p class="pd-note">السعر نهائي للمحل. المعاينة والفحص قبل الشراء.</p>
+      <table class="pd-table">
+        <tbody id="pdSpecs"></tbody>
+      </table>
+      <div class="pd-actions">
+        <a class="btn btn-primary" id="pdWhats" href="#" target="_blank" rel="noopener noreferrer">اطلب على واتساب</a>
+        <button class="btn btn-ghost" id="pdShare" type="button">نسخ بيانات الجهاز</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/guard.js"></script>
+<script src="assets/js/photos-a.js"></script>
+<script src="assets/js/photos-b.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
