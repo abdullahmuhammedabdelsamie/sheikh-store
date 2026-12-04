@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src https://sheikh-admin.abdullah-muhammed-abdelsamie.workers.dev; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<title>إدارة الأجهزة — الشيخ ستور</title>
+<link rel="icon" href="../assets/img/logo.svg">
+<link rel="stylesheet" href="../assets/css/fonts-ar.css">
+<link rel="stylesheet" href="../assets/css/fonts-latin.css">
+<link rel="stylesheet" href="../assets/css/store.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+
+<!-- الرابط مش مظبوط -->
+<section class="lock" id="badLinkView" hidden>
+  <div class="lock-card">
+    <img src="../assets/img/logo.svg" alt="" class="lock-logo">
+    <h1>الرابط مش مظبوط</h1>
+    <p class="lock-sub">افتح صفحة الإدارة من الرابط الكامل اللي معاك (فيه <b>?k=</b> في الآخر).</p>
+  </div>
+</section>
+
+<div class="admin" id="appView" hidden>
+  <header class="admin-head">
+    <div class="wrap admin-head-in">
+      <div>
+        <h1>إدارة الأجهزة</h1>
+        <p class="admin-sub">ضيف أو عدّل جهاز، وبعدين دوس "نشر على الموقع".</p>
+      </div>
+      <div class="admin-head-actions">
+        <a class="btn btn-ghost" href="../index.html" target="_blank" rel="noopener">عرض الموقع</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap admin-main">
+
+    <!-- حالة النشر -->
+    <div class="panel publish-panel">
+      <div class="publish-row">
+        <div>
+          <h2>النشر على الموقع</h2>
+          <p class="publish-state" id="publishState">جاهز.</p>
+        </div>
+        <div class="publish-actions">
+          <button class="btn btn-primary" id="publishBtn" type="button">نشر على الموقع</button>
+          <button class="btn btn-ghost" id="pullBtn" type="button">تحديث من الموقع</button>
+        </div>
+      </div>
+      <p class="publish-note" id="publishNote" hidden></p>
+    </div>
+
+    <div class="admin-toolbar">
+      <button class="btn btn-primary" id="addBtn" type="button">+ إضافة جهاز</button>
+      <button class="btn btn-ghost" id="exportBtn" type="button">تنزيل نسخة data.js</button>
+      <button class="btn btn-ghost" id="importBtn" type="button">رفع نسخة data.js</button>
+      <input type="file" id="importFile" accept=".js,.txt,application/javascript" hidden>
+    </div>
+
+    <p class="admin-note" id="storageNote" hidden></p>
+
+    <form class="panel" id="deviceForm" hidden autocomplete="off">
+      <h2 id="formTitle">إضافة جهاز</h2>
+      <div class="grid-2">
+        <label class="field"><span>الماركة *</span><input id="fBrand" required maxlength="30" placeholder="Dell / HP / ASUS / MSI / Lenovo"></label>
+        <label class="field"><span>الموديل *</span><input id="fModel" required maxlength="60" placeholder="Alienware 17 R5"></label>
+        <label class="field"><span>الفئة *</span>
+          <select id="fTier" required>
+            <option value="1">الفئة الأولى</option>
+            <option value="2">الفئة الثانية</option>
+            <option value="3">الفئة الثالثة</option>
+          </select>
+        </label>
+        <label class="field"><span>السعر (جنيه) *</span><input id="fPrice" type="number" min="1" max="10000000" step="1" required placeholder="25000"></label>
+        <label class="field"><span>المعالج</span><input id="fCpu" maxlength="60" placeholder="Core i7-11800H"></label>
+        <label class="field"><span>كارت الشاشة</span><input id="fGpu" maxlength="60" placeholder="RTX 3050 4GB"></label>
+        <label class="field"><span>الرام (نص)</span><input id="fRam" maxlength="40" placeholder="16GB DDR4"></label>
+        <label class="field"><span>الرام (جيجا)</span><input id="fRamGB" type="number" min="0" max="4096" step="1" placeholder="16"></label>
+        <label class="field"><span>التخزين (نص)</span><input id="fDisk" maxlength="40" placeholder="512GB NVMe SSD"></label>
+        <label class="field"><span>التخزين (جيجا)</span><input id="fStorageGB" type="number" min="0" max="8192" step="1" placeholder="512"></label>
+        <label class="field"><span>الشاشة</span><input id="fScreen" maxlength="40" placeholder="15.6 بوصة 144Hz"></label>
+        <label class="field"><span>مقاس الشاشة (بوصة)</span><input id="fScreenInch" type="number" min="0" max="32" step="0.1" placeholder="15.6"></label>
+        <label class="field"><span>معدل التحديث (Hz) — اختياري</span><input id="fHz" type="number" min="30" max="1000" step="1" placeholder="144"></label>
+      </div>
+
+      <div class="field">
+        <span>الاستخدام</span>
+        <div class="checks">
+          <label><input type="checkbox" value="gaming" class="fUse"> ألعاب</label>
+          <label><input type="checkbox" value="pro" class="fUse"> شغل هندسي</label>
+          <label><input type="checkbox" value="media" class="fUse"> أفلام وتصميم</label>
+        </div>
+      </div>
+
+      <div class="field">
+        <span>صورة الجهاز</span>
+        <div class="photo-row">
+          <div class="photo-prev" id="photoPrev"><span>مفيش صورة</span></div>
+          <div>
+            <input type="file" id="fPhoto" accept="image/jpeg,image/png,image/webp">
+            <p class="hint">JPG أو PNG أو WEBP، أقل من 8 ميجا. بتتصغّر تلقائيًا وتتحفظ جوه الملف.</p>
+            <button class="btn btn-quiet" id="clearPhoto" type="button" hidden>شيل الصورة</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button class="btn btn-primary" type="submit" id="saveBtn">حفظ الجهاز</button>
+        <button class="btn btn-ghost" id="cancelBtn" type="button">إلغاء</button>
+      </div>
+    </form>
+
+    <div class="panel">
+      <div class="panel-head">
+        <h2>الأجهزة في الكاتالوج (<span id="deviceCount">0</span>)</h2>
+        <span class="size-tag" id="sizeTag"></span>
+      </div>
+      <div class="devices" id="devices"></div>
+    </div>
+
+    <p class="admin-privacy">اللي معاه الرابط ده يقدر يضيف أجهزة — خليه معاك ومتبعتوش لحد.</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/guard.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
