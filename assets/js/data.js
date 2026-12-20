@@ -1,7 +1,7 @@
 /* بيانات كتالوج الشيخ ستور — ملف data.js */
 window.STORE_DATA = {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-20",
   "tiers": {
     "1": "الفئة الأولى · الأداء الاقتصادي الذكي",
     "2": "الفئة الثانية · المتوسطة الاحترافية",
@@ -562,6 +562,26 @@ window.STORE_DATA = {
         "gaming",
         "media"
       ]
+    },
+    {
+      "id": "Lkvwh3ol4",
+      "number": 26,
+      "brand": "TOKENCHECK",
+      "model": "Token Check ZZ",
+      "tier": 1,
+      "price": 1000,
+      "cpu": "",
+      "gpu": "",
+      "gpuFamily": "",
+      "ram": "",
+      "ramGB": 0,
+      "disk": "",
+      "storageGB": 0,
+      "screen": "",
+      "screenInch": 0,
+      "hz": null,
+      "photo": "",
+      "use": []
     }
   ]
 };
